@@ -7,15 +7,45 @@ Scrum is as difficult framework, often coupled with tools like Jira, Jenkins, So
 
 How to convince your boss that work is done, visually.
 
-# Goals
+# Epics
 ## Sprint and stories
 Goal : know the workload of each sprint in SP (Story points)
 
+Contains a list of "stool pigeons":
+* start date
+* end date
+* working days (e.g: "15")
+* SP a.k.a "story points" (e.g: "102")
+* velocity (e.g: "0,93")
+* Team capacity (e.g: "112")
+
+The last 4 data are not editable and are computed like this:
+working days = (number of days between start date and date) - (non working days)
+SP = sum(stories.points)
+capacity = working days * members.count - sum(members.vacationDays.count)
+velocity = SP / capacity
+
+Dependency of this item : calendar/vacation (see below)
+
 ## Team members
-Goal : hande members in order to know the capacity of the team (number of workdays per sprint)
+Goal : handle members in order to know the capacity of the team (number of workdays per sprint)
+
+Store minimal information about members:
+* First name
+* Last name
+* pseudo ?
+* avatar or email (see gravatar.com)
+* role (SM, DEV, PO)
 
 ## Calendar / Vacations
 Goal : handle vacations in order to know how many work days are expected within a sprint
+
+Store list of vacations days for each member
+"As a member, I want to enter a new day off to allow the scrum master to get an estimation of the capacity of the team for the next sprint"
+
+Each member can display the list of its day off. The SM can display the list of all day off during a period of time.
+
+Dependency of this item : member (see above)
 
 ## Charts
 Goal : display visually burndown and burnup charts
