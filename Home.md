@@ -37,13 +37,17 @@ Store minimal information about members:
 * avatar or email (see gravatar.com)
 * role (SM, DEV, PO)
 
+No authentication as each member should be confident in others (it looks simpler to implement as well ;-))
+
 ## Calendar / Vacations
 Goal : handle vacations in order to know how many work days are expected within a sprint
 
 Store list of vacations days for each member
 "As a member, I want to enter a new day off to allow the scrum master to get an estimation of the capacity of the team for the next sprint"
 
-Each member can display the list of its day off. The SM can display the list of all day off during a period of time.
+Each member can display the list of its day off. all members can display the list of all day off during a period of time.
+
+Only SM can create a day-off on behalf another member (low priority feature)
 
 Dependency of this item : member (see above)
 
