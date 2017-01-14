@@ -55,6 +55,9 @@ Only SM can create a day-off on behalf another member (low priority feature)
 
 Dependency of this item : member (see above)
 
+Mockup:
+sprint-graph/tree/master/project_assets/png/Vacations.png
+
 ## Charts
 Goal : display visually burndown and burnup charts
 
