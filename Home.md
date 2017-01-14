@@ -39,6 +39,8 @@ Store minimal information about members:
 
 No authentication as each member should be confident in others (it looks simpler to implement as well ;-))
 
+![Members mockup](https://github.com/amauryleclerc/sprint-graph/tree/master/project_assets/png/Members.png)
+
 ## Calendar / Vacations
 Goal : handle vacations in order to know how many work days are expected within a sprint
 
