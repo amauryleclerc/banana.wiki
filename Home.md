@@ -67,6 +67,12 @@ see: http://jsfiddle.net/gh/get/jquery/3.1.1/highcharts/highcharts/tree/master/s
 ## Statistics
 Goal : Keep an eye on historical statistics of a project (evolution of velocity, number of stories handles per sprint...and so on)
 
+# Extra EPICS
+
+## Public holiday  calendar
+use the API https://holidayapi.com/ to get the list of "public" holidays (depends on country)
+
+
 
 
 
