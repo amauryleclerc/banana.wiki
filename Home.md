@@ -64,6 +64,9 @@ Goal : display visually burndown and burnup charts
 "Nice to Have" feature : annotations related to graph points (stories added, removed, story closed during the day...)
 see: http://jsfiddle.net/gh/get/jquery/3.1.1/highcharts/highcharts/tree/master/samples/highcharts/members/renderer-label-on-chart/
 
+## Settings
+Goal : settings should be reduced to minimum but some elements need to be configured like the connection to Jira if we want to import the stories from this tool.
+
 ## Statistics
 Goal : Keep an eye on historical statistics of a project (evolution of velocity, number of stories handles per sprint...and so on)
 
