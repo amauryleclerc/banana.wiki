@@ -74,6 +74,13 @@ Goal : settings should be reduced to minimum but some elements need to be config
 ## Statistics
 Goal : Keep an eye on historical statistics of a project (evolution of velocity, number of stories handles per sprint...and so on)
 
+## Authentication
+Goal : allow members to have their own space to allow them to edit their own calendar.
+Roles might be: 
+* scrum member (permission to edit vacation)
+* stakeholder (permission to view and edit charts) 
+* scrum reporter (permission to edit stories)
+
 ## Public holiday  calendar
 use the API https://holidayapi.com/ to get the list of "public" holidays (depends on country)
 
