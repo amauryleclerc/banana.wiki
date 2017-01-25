@@ -7,7 +7,7 @@ Scrum is as difficult framework, often coupled with tools like Jira, Jenkins, So
 
 How to convince your boss that work is done, visually.
 
-# Epics
+# Release 1
 ## Sprint and stories
 Goal : know the workload of each sprint in SP (Story points)
 
@@ -64,13 +64,15 @@ Goal : display visually burndown and burnup charts
 "Nice to Have" feature : annotations related to graph points (stories added, removed, story closed during the day...)
 see: http://jsfiddle.net/gh/get/jquery/3.1.1/highcharts/highcharts/tree/master/samples/highcharts/members/renderer-label-on-chart/
 
+# Release 2
+## Rules
+Goal : define and execute periodically functional rules of your project. A rule is defined by a description and a state. A rule session defines a new test or acceptance session.
+
 ## Settings
 Goal : settings should be reduced to minimum but some elements need to be configured like the connection to Jira if we want to import the stories from this tool.
 
 ## Statistics
 Goal : Keep an eye on historical statistics of a project (evolution of velocity, number of stories handles per sprint...and so on)
-
-# Extra EPICS (Nice to have)
 
 ## Public holiday  calendar
 use the API https://holidayapi.com/ to get the list of "public" holidays (depends on country)
