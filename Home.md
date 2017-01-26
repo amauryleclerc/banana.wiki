@@ -65,6 +65,8 @@ Goal : display visually burndown and burnup charts
 see: http://jsfiddle.net/gh/get/jquery/3.1.1/highcharts/highcharts/tree/master/samples/highcharts/members/renderer-label-on-chart/
 
 # Release 2
+## i18n / l10n
+
 ## Rules
 Goal : define and execute periodically functional rules of your project. A rule is defined by a description and a state. A rule session defines a new test or acceptance session.
 
