@@ -8,6 +8,7 @@ Scrum is as difficult framework, often coupled with tools like Jira, Jenkins, So
 How to convince your boss that work is done, visually.
 
 # Release 1
+Delivery date: 05/02/2017 : release is v1.0.1
 ## Sprint and stories
 Goal : know the workload of each sprint in SP (Story points)
 
